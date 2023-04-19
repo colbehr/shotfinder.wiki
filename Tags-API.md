@@ -1,9 +1,13 @@
 
 # Tags API
 The `/tags` route is related to handling CRUD (Create, Read, Update, Delete) operations for a tag object. The tag object is for filling search terms.
+
 ## GET /
+
 **URL** : `/tags` 
+
 **Method** : `GET` 
+
 This route is used to get a set of tags from the database. It can be used with a search query parameter to filter the results by tags starting with or containing the search term.
 
 - Query parameter:
@@ -18,8 +22,11 @@ This route is used to get a set of tags from the database. It can be used with a
 ]
 ```
 ## POST /
+
 **URL** : `/tags` 
+
 **Method** : `POST` 
+
 This route is used to add a new tag to the database.
 -   Request body:
     -   tag: specifies the tag string to add.
