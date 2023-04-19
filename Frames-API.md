@@ -3,7 +3,9 @@ The `/frames` route is related to handling CRUD (Create, Read, Update, Delete) o
 
 ## GET / 
 **URL** : `/frames/`
+
 **Method** : `GET`
+
 
 This route is used to search for frames in the database based on a search query or to populate the front page without a search query.
  - Query parameters:
@@ -24,8 +26,11 @@ This route is used to search for frames in the database based on a search query 
     }
 ```
 ## GET /:id
+
 **URL** : `/frames/:id`
+
 **Method** : `GET`
+
 This route is used to get a specific frame from the database.
 - Path parameter:
 	- id: specifies the ID of the frame to retrieve.
@@ -44,8 +49,11 @@ Returns the frame object.
 ```
 
 ## POST /
+
 **URL** : `/frames/`
+
 **Method** : `POST`
+
 This route is used to upload a new frame to the database and server.
 - Request body:
    - file: (required) specifies the image file to upload.
@@ -76,8 +84,11 @@ Returns the newly created frame object.
 ```
 
 ## PATCH /:id
+
 **URL** : `/frames/:id`
+
 **Method** : `PATCH`
+
 This route is used to update an existing frame in the database.
 - Path parameter:
     - id: specifies the ID of the frame to update.
@@ -100,8 +111,11 @@ Returns the updated frame object.
 ```
 
 ## DELETE /:id
+
 **URL** : `/frames/:id`
+
 **Method** : `DELETE`
+
 This route is used to delete a specific frame from the database.
 - Path parameter:
     - id: specifies the ID of the frame to delete.
