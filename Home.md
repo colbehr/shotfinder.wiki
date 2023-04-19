@@ -1,7 +1,7 @@
 
-# Shotfinder API 
+# ShotFinder API 
 
-The Shotfinder API provides endpoints for managing frames and tags. The Open Endpoints section of the API documentation lists the available endpoints that can be accessed.
+The ShotFinder API provides endpoints for managing frames and tags. The Open Endpoints section of the API documentation lists the available endpoints that can be accessed.
 
 ## Open Endpoints
 
