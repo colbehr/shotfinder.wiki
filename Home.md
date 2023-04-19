@@ -1,9 +1,7 @@
 
 # Shotfinder API 
 
-These examples were taken from projects mainly using [Django Rest
-Framework](https://github.com/tomchristie/django-rest-framework) and so the
-JSON responses are often similar to the way in which DRF makes responses.
+The Shotfinder API provides endpoints for managing frames and tags. The Open Endpoints section of the API documentation lists the available endpoints that can be accessed.
 
 ## Open Endpoints
 
